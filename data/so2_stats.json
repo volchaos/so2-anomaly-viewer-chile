@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "high_threshold_du": 0.45,
   "low_threshold_du": 0.2,
   "min_seed_pixels": 4,
@@ -11,22 +11,6 @@
       "lat": -39.42,
       "lon": -71.939,
       "history": [
-        {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
         {
           "date": "2026-09-03",
           "so2_tons": 0.0,
@@ -725,6 +709,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -738,22 +730,6 @@
       "lon": -71.733,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -1451,6 +1427,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -1464,22 +1448,6 @@
       "lon": -72.614,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -2177,6 +2145,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -2190,22 +2166,6 @@
       "lon": -71.368,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -2903,6 +2863,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -2916,22 +2884,6 @@
       "lon": -72.112,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -3629,6 +3581,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -3642,22 +3602,6 @@
       "lon": -72.499,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -4355,6 +4299,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -4368,22 +4320,6 @@
       "lon": -72.03,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -5081,6 +5017,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -5094,22 +5038,6 @@
       "lon": -71.351,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -5807,6 +5735,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -5820,22 +5756,6 @@
       "lon": -72.073,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -6533,6 +6453,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -6546,22 +6474,6 @@
       "lon": -72.65,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -7259,6 +7171,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -7272,22 +7192,6 @@
       "lon": -71.589,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -7985,6 +7889,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -7998,22 +7910,6 @@
       "lon": -72.97,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -8711,6 +8607,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -8724,22 +8628,6 @@
       "lon": -67.731,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -9437,6 +9325,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -9450,22 +9346,6 @@
       "lon": -72.445,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -10163,6 +10043,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -10176,22 +10064,6 @@
       "lon": -72.4,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -10894,6 +10766,14 @@
           "plume_pixels": 0,
           "plume_km2": 0.0,
           "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
         }
       ]
     },
@@ -10901,22 +10781,6 @@
       "lat": -38.977,
       "lon": -71.519,
       "history": [
-        {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
         {
           "date": "2026-09-03",
           "so2_tons": 0.0,
@@ -11622,6 +11486,14 @@
           "plume_pixels": 0,
           "plume_km2": 0.0,
           "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
         }
       ]
     },
@@ -11629,22 +11501,6 @@
       "lat": -37.85,
       "lon": -71.17,
       "history": [
-        {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
         {
           "date": "2026-09-03",
           "so2_tons": 0.0,
@@ -12343,6 +12199,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -12356,22 +12220,6 @@
       "lon": -70.751,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -13069,6 +12917,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -13082,22 +12938,6 @@
       "lon": -71.446,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -13795,6 +13635,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -13808,22 +13656,6 @@
       "lon": -71.717,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -14521,6 +14353,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -14534,22 +14374,6 @@
       "lon": -69.143,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -15247,6 +15071,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -15260,22 +15092,6 @@
       "lon": -70.574,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -15973,6 +15789,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -15986,22 +15810,6 @@
       "lon": -72.431,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -16699,6 +16507,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -16712,22 +16528,6 @@
       "lon": -71.501,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -17425,6 +17225,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -17438,22 +17246,6 @@
       "lon": -72.155,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -18151,6 +17943,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -18164,22 +17964,6 @@
       "lon": -70.507,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -18877,6 +18661,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -18890,22 +18682,6 @@
       "lon": -72.868,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -19603,6 +19379,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -19616,22 +19400,6 @@
       "lon": -69.802,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -20329,6 +20097,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -20342,22 +20118,6 @@
       "lon": -69.089,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -21055,6 +20815,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -21068,22 +20836,6 @@
       "lon": -69.894,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -21786,6 +21538,14 @@
           "plume_pixels": 0,
           "plume_km2": 0.0,
           "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
         }
       ]
     },
@@ -21793,24 +21553,6 @@
       "lat": -52.326,
       "lon": -73.379,
       "history": [
-        {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 12427.75,
-          "max_du": 1.937,
-          "plume_pixels": 8085,
-          "plume_km2": 580568.8,
-          "data_ok": true,
-          "centroid_lat": -55.2742,
-          "centroid_lon": -72.1441
-        },
         {
           "date": "2026-09-03",
           "so2_tons": 12253.32,
@@ -22520,6 +22262,14 @@
           "plume_pixels": 0,
           "plume_km2": 0.0,
           "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
         }
       ]
     },
@@ -22527,22 +22277,6 @@
       "lat": -18.112,
       "lon": -69.509,
       "history": [
-        {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
         {
           "date": "2026-09-03",
           "so2_tons": 0.0,
@@ -23241,6 +22975,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -23254,22 +22996,6 @@
       "lon": -72.579,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -23967,6 +23693,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -23980,22 +23714,6 @@
       "lon": -73.079,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -24693,6 +24411,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -24706,22 +24432,6 @@
       "lon": -71.164,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -25419,6 +25129,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -25432,22 +25150,6 @@
       "lon": -68.391,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -26145,6 +25847,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -26158,22 +25868,6 @@
       "lon": -73.164,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -26871,6 +26565,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -26884,22 +26586,6 @@
       "lon": -68.56,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -27597,6 +27283,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -27610,22 +27304,6 @@
       "lon": -72.794,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -28323,6 +28001,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -28336,22 +28022,6 @@
       "lon": -70.855,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -29054,6 +28724,14 @@
           "plume_pixels": 0,
           "plume_km2": 0.0,
           "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
         }
       ]
     },
@@ -29061,22 +28739,6 @@
       "lat": -34.817,
       "lon": -70.34,
       "history": [
-        {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
         {
           "date": "2026-09-03",
           "so2_tons": 0.0,
@@ -29782,6 +29444,14 @@
           "plume_pixels": 0,
           "plume_km2": 0.0,
           "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
         }
       ]
     },
@@ -29789,22 +29459,6 @@
       "lat": -19.155,
       "lon": -68.82,
       "history": [
-        {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
         {
           "date": "2026-09-03",
           "so2_tons": 0.0,
@@ -30503,6 +30157,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -30516,22 +30178,6 @@
       "lon": -68.18,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -31229,6 +30875,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
@@ -31242,22 +30896,6 @@
       "lon": -72.988,
       "history": [
         {
-          "date": "2026-09-01",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
-          "date": "2026-09-02",
-          "so2_tons": 0.0,
-          "max_du": 0.0,
-          "plume_pixels": 0,
-          "plume_km2": 0.0,
-          "data_ok": true
-        },
-        {
           "date": "2026-09-03",
           "so2_tons": 0.0,
           "max_du": 0.0,
@@ -31955,6 +31593,14 @@
         },
         {
           "date": "2026-11-29",
+          "so2_tons": 0.0,
+          "max_du": 0.0,
+          "plume_pixels": 0,
+          "plume_km2": 0.0,
+          "data_ok": false
+        },
+        {
+          "date": "2026-12-01",
           "so2_tons": 0.0,
           "max_du": 0.0,
           "plume_pixels": 0,
